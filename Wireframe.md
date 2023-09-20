@@ -30,4 +30,7 @@
 
 ![favorites](https://github.com/nickhosman/Petsy/assets/116920331/7491acf1-7f44-4126-8d77-9c124292039e)
 
+## My Listings Page
+
+![my listings](https://github.com/nickhosman/Petsy/assets/116920331/609b51bb-000b-4431-bc9a-b7cc61185952)
 
