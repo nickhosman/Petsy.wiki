@@ -37,4 +37,4 @@
   * While on any page of the site:
     * I can click on a 'List a Product' button on a dropdown menu to be taken to the /new-listing page
       * So I can easily navigate to the new listing page
-  * While I'm on the '/new-listing' page
+  * While I'm on the `/new-listing` page
