@@ -1,3 +1,12 @@
-## Home Page
+## Landing Page
 
 ![home page](https://github.com/nickhosman/Petsy/assets/116920331/737c3e4a-ace9-4d98-95f4-5436f165d8e0)
+
+## All Products Page
+
+![products page](https://github.com/nickhosman/Petsy/assets/116920331/59f565fa-1545-4e63-b876-ac548c82d560)
+
+## Product Detail Page
+
+![product details](https://github.com/nickhosman/Petsy/assets/116920331/446b3303-d855-4115-bc4f-4765076a4329)
+
