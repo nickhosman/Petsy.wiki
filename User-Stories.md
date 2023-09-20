@@ -37,4 +37,5 @@
   * While on any page of the site:
     * I can click on a 'List a Product' button on a dropdown menu to be taken to the /new-listing page
       * So I can easily navigate to the new listing page
-  * While I'm on the `/new-listing` page
+  * While I'm viewing the 'new-listing' form:
+    * I would like to be able to enter the product name, a description, a price, and choose from a selection of Categories that fit the product on a clearly laid out form
