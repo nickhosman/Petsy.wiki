@@ -17,7 +17,7 @@
 | id          | integer   | not null, primary key |
 | name        | string    | not null              |
 
-## 'tags'
+## `tags`
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
