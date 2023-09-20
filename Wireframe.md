@@ -13,3 +13,7 @@
 ## Create a Listing Page
 
 ![create listing](https://github.com/nickhosman/Petsy/assets/116920331/bca4077f-a5f1-49f2-ba81-513260bd3352)
+
+## Edit a Listing Page
+
+![edit listing](https://github.com/nickhosman/Petsy/assets/116920331/83ab8697-4a96-4dd1-8edb-35a431087962)
