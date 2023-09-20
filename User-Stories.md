@@ -39,3 +39,46 @@
       * So I can easily navigate to the new listing page
   * While I'm viewing the 'new-listing' form:
     * I would like to be able to enter the product name, a description, a price, and choose from a selection of Categories that fit the product on a clearly laid out form
+    * I would like to be redirected to the '/my-products' page upon successful submission of the form
+      * So I can easily view my new listing
+  * When I enter invalid data on the new listing form:
+    * I would like the site to inform me of the validations I failed to pass, and repopulate the form with my valid entries
+      * So that I can try again without needing to refill fields I entered valid data into
+
+### Viewing Listings
+* As a logged in _or_ logged out user, I want to be able to view a selection of products
+  * When I am on the '/' page:
+    * I can view __________ listed products
+
+* As a logged in _or_ logged out user, I want to be able to search and filter listings through search terms and tags
+  * When I am on any page of the site:
+    * I should be able to type into a clearly visible search bar to find products related to my search terms
+  * When I am on the '/search' page:
+    * I would like to be able to choose the order of the displayed products through a drop down menu labelled "Order by"
+      * So that I can more easily find what I'm looking for
+    * I would like to be able to filter the search results by categories or tags through a drop down menu labelled "Filter by"
+      * So that I can more easily find what I'm looking for
+
+* As a logged in _or_ logged out user, I want to be able to view a specific Product and it's associated reviews
+  * When I am on the '/products/:id' page:
+    * I can view information about the product, as well as associated reviews
+
+* As a logged in user, I want to be able to view all of the products that I have listed
+  * When I am on any page of the site:
+    * I should be able to open a dropdown menu from the navigation bar that includes the option "Manage Products" that, when clicked, will navigate me to the '/products/manage' page
+      * So that I can easily find a collection of my own listings
+    
+
+### Updating Listings
+* As a logged in user, I want to be able to edit my listings by clicking on an Edit button associated with the listing
+  * When on the '/products/manage' page:
+    * I can click "Edit" to make permanent changes to Products I have listed
+      * So that I can fix any errors I make in my product listing
+
+### Deleting Listings
+* As a logged in user, I want to be able to delete my listings by clicking on a Delete button associated with the listing
+  * When on the '/products/manage' page:
+    * I can click "Delete" to permanently delete a product listing I have posted
+      * So that I can easily remove a product
+      
+
