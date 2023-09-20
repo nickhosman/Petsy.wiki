@@ -22,3 +22,12 @@
 
 ![create review](https://github.com/nickhosman/Petsy/assets/116920331/2985133b-4288-4abf-b9d5-37703922dd34)
 
+## Edit Review Form
+
+![edit review](https://github.com/nickhosman/Petsy/assets/116920331/22c6cc6c-84ad-48df-90e1-c8b87360a6c7)
+
+## Favorites Page
+
+![favorites](https://github.com/nickhosman/Petsy/assets/116920331/7491acf1-7f44-4126-8d77-9c124292039e)
+
+
