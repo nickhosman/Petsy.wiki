@@ -32,4 +32,9 @@
       * So that I can easily log out to keep my information secure
 
 ## Product Listings
-
+### Create Listing
+* As a logged in user, I want to be able to list a new product via an easy to find menu option on the navigation bar.
+  * While on any page of the site:
+    * I can click on a 'List a Product' button on a dropdown menu to be taken to the /new-listing page
+      * So I can easily navigate to the new listing page
+  * While I'm on the '/new-listing' page
